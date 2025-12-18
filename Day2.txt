@@ -1,0 +1,44 @@
+* add javascript code to vs code 
+* added soe techniques to my html css code  in vs code
+* move this to git hub and update it 
+* gp the file manager open cmd 
+* git add script.js
+* git commit -m "seo purpose"
+
+C>git pull origin master
+error
+
+git commit -m "enter the commit name"
+[master 09a40c8] enter the commit name
+
+>git pull origin master
+From https://github.com/saimallika1409/GenAI-Training
+ * branch            master     -> FETCH_HEAD
+Already up to date.
+
+>git push -u origin master
+Enumerating objects: 7, done.
+Counting objects: 100% (7/7), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (5/5), done.
+Writing objects: 100% (5/5), 1.44 KiB | 367.00 KiB/s, done.
+Total 5 (delta 2), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (2/2), completed with 1 local object.
+To https://github.com/saimallika1409/GenAI-Training.git
+   b3343fc..09a40c8  master -> master
+branch 'master' set up to track 'origin/master'
+
+
+* aftee this go to the settings and find collaborations
+* asks verifying 
+* add ur frnd with email or username of her GitHub
+
+*downloading projects from the giuthub 
+* go to code 
+click on the download zip
+file downloads 
+
+* admin --> settings --> collaborations -->
+add people --> shared repository --> fork repository --> 
+shared repository person accept inivtatipomn through gmail or GitHub notification accept the inviation -->
+then create new branch --> modify existing file code or add new file -->click pull request add title and desc of cahnges
