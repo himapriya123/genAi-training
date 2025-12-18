@@ -1,0 +1,36 @@
+17-12-25(portfolio)
+
+
+                          Training classes
+  git:
+
+Git is a distributed version control system used to track changes in source code during software development.
+
+GitHub:
+
+GitHub is a web-based hosting platform for Git repositories.
+It provides a place to store Git projects online and offers collaboration tools for teams.
+
+
+after we should run our folder in the path type for the cmd
+PUSHING 
+
+git -- version
+git init 
+git add .
+git commit -m "my first commit"
+then we will get the create mode then our files are saved to the repository
+ git remote add origin https://github.com/himapriya123/genAi-training.git
+git branch
+git  Branches allow developers to work on different features or fixes without affecting the main code.
+>git branch -m master
+git push -u origin master
+ https://himapriya123.github.io/genAi-training/
+directly we will navigate throughs the GitHub signup window 
+then we need to give the credentials
+so in that create the new repository - genAi training
+and In that we will get the files what we have created
+and then give the domain name what required for the application
+so after this we will get the refreshed page then we get the visit site 
+so click on the visit site then our application will be displayed
+https://himapriya123.github.io/genAi-training/
